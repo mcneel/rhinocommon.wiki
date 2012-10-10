@@ -4,10 +4,10 @@ RhinoCommon supports a build "flavor" that allows it to be a .NET SDK for the Op
 
 When built for OpenNURBS, RhinoCommon compiles will consist of two DLLs
 
-1. RhinoCommon.DLL (C# DLL which .NET applications would reference)
-1. rhcommon_opennurbs.DLL (Native C++ DLL which includes all of the opennurbs library)
+1. Rhino3dmIO.DLL (C# DLL which .NET applications would reference)
+1. rhino3dmio_native.DLL (Native C++ DLL which includes all of the opennurbs library)
 
-RhinoCommon.DLL uses pInvoke to call C functions exported from rhcommon_c.DLL in order to do most of the "heavy lifting" in OpenNURBS. Make sure that both of these DLLs are in the same directory when used as a reference in your .NET application.
+Rhino3dmIO.DLL uses pInvoke to call C functions exported from rhino3dmio_native.DLL in order to do most of the "heavy lifting" in OpenNURBS. Make sure that both of these DLLs are in the same directory when used as a reference in your .NET application.
 
 Currently, the only tested and supported compiled for the following process is Visual Studio 2010
 
