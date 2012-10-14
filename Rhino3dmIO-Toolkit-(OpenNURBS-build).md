@@ -14,6 +14,6 @@ Currently, the only tested and supported compiled for the following process is V
 # Steps
 1. Get all of the source code for the RhinoCommon project on github (https://github.com/mcneel/rhinocommon)
 1. Download the OpenNURBS C++ toolkit (www.opennurbs.org).  Unzip the source code and place it in the directory named opennurbs.  This is located in the RhinoCommon project under rhinocommon/c/opennurbs
-1. 
+1. Open the Rhino3dmIO.sln in Visual Studio 2010.  This solution contains the C# and C++ projects needed along with sample C# console applications for testing.  You should now be able to compile and test the samples.
 
 If you have any questions, do not hesitate to contact me (steve@mcneel.com)
