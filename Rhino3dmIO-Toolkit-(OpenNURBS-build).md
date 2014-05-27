@@ -1,6 +1,3 @@
-Rhino3dmIO
-========
-
 RhinoCommon supports a build "flavor" that allows it to be a .NET SDK for the OpenNURBS library (www.opennurbs.org).  This allows you to write .NET applications that can read/write the .3dm file format and since you have access to the full source debug down to every little piece of code.
 
 **NOTE: This is NOT meant for any Rhino plug-in development.  You should only be using this library if you are attempting to read/write 3dm files from an application other than Rhino!**
