@@ -12,7 +12,6 @@ When built for OpenNURBS, RhinoCommon compiles will consist of two dynamic libra
 
 Rhino3dmIO.DLL uses pInvoke to call C functions exported from rhino3dmio_native.DLL in order to do most of the "heavy lifting" in OpenNURBS. On Windows, make sure that both of these DLLs are in the same directory when used as a reference in your .NET application.
 
---------------------
 
 Windows
 --------
@@ -39,8 +38,6 @@ Changes that were made:
 - the project's Post-build event has been modified so the rhino3dmio_native.dll gets copied to the same output directory as Rhino3dmIO.dll when the project is built.
 
 If you have any questions, do not hesitate to contact steve@mcneel.com
-
---------------------
 
 Mac OS X
 --------
