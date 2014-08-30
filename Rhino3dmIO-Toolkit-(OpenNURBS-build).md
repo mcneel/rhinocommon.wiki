@@ -54,11 +54,11 @@ More details:
 - Your project will need to create a After Build event that assures that the native library (libopennurbs.dylib) is copied to the appropriate location.  (Console applications - like example\_read\_mac - require that the library is in the same folder as the executable and be renamed to rhino3dmio_native as well.)
 - If your project is targeting MonoMac/Xamarin.Mac - the most likely scenario - you will need to copy libopennurbs.dylib into the Application Bundle using an After Build command.  The conventional location for frameworks and libraries is:
 `$TARGET_DIR/Contents/Frameworks/$FRAMEWORK_NAME`
-- The most convenient way to reference libopennurbs.dylib in a MonoMac/Xamarin.Mac project is to add an .exe.config file to your project.  This file should be named `${ProjectName}.exe.config` with the "Copy to output directory" property set to "Copy if newer" or "Always copy."  This config file should contain the following: 
+- The most convenient way to reference libopennurbs.dylib in a MonoMac/Xamarin.Mac project is to add an .dll.config file to your project so that the Rhino3dmIO.dll can consume the native library.  This file should be named `Rhino3dmIO.dll.config` with the "Copy to output directory" property set to "Copy if newer" or "Always copy."  This config file should contain the following: 
 
 ``
 <configuration>
-   <dllmap dll="libopennurbs" target="@executable_path/../Frameworks/libopennurbs.dylib"/>
+   <dllmap dll="rhino3dmio_native" target="@executable_path/../Frameworks/libopennurbs.dylib"/>
 </configuration> 
 ``
 
