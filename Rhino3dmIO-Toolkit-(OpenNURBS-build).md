@@ -17,7 +17,7 @@ There are two ways to use the Rhino3dmIO Toolkit.  You can either compile from t
 ### Steps to compile from source
 note: Currently, the only tested and supported compiled for the following process is Visual Studio 2010
 
-1. Get all of the source code for the [RhinoCommon project](https://github.com/mcneel/rhinocommon)
+1. Get all of the source code for the [RhinoCommon project](https://github.com/mcneel/rhinocommon).  Ensure you target the 'rhino3dmio' branch.
 2. Download the [OpenNURBS C++ toolkit](http://www.rhino3d.com/opennurbs).  Unzip the source code and place it in the folder titled opennurbs.  This is located in the RhinoCommon project under rhinocommon/c/opennurbs
 1. Open the Rhino3dmIO.sln in Visual Studio 2010.  This solution contains the C# and C++ projects needed along with sample C# console applications for testing.  You should now be able to compile and test the samples.
 
